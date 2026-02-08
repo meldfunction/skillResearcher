@@ -1,0 +1,90 @@
+# skillResearcher Interest Configuration
+# Customize this file to focus on what matters to YOUR workflow
+
+# Areas you actively work on (your "gym areas")
+focus_areas:
+  - reasoning_models          # LLM reasoning capabilities
+  - local_models             # Self-hosted AI
+  - automation_tools         # Workflow automation
+  - developer_tools          # Coding assistance
+  - productivity_systems     # Personal knowledge management
+  - prompt_engineering       # Effective prompting techniques
+
+# Areas to ignore (noise filtering)
+ignore_areas:
+  - crypto                   # Cryptocurrency/blockchain
+  - web3                     # Web3/NFT hype
+  - gaming                   # Gaming AI (unless that's your focus)
+  - social_media_marketing   # Growth hacking content
+  - generic_startup_advice   # Non-AI startup content
+
+# Sources to monitor
+monitoring_sources:
+  reddit:
+    - r/LocalLLaMA           # Local model discussions
+    - r/ClaudeCode           # Claude Code specific
+    - r/ClaudeAI             # General Claude
+    - r/ChatGPT              # ChatGPT techniques
+    - r/ChatGPTCoding        # Coding with ChatGPT
+  
+  twitter:
+    - "@anthropicai"         # Anthropic official
+    - "@OpenAI"              # OpenAI official
+    - "@GregKamradt"         # Prompt engineering
+    - "@simonw"              # LLM development
+  
+  hackernews:
+    keywords: ["LLM", "Claude", "GPT", "local AI", "self-hosted"]
+
+# Engagement thresholds (what counts as "signal")
+engagement_threshold:
+  min_upvotes: 50            # Reddit minimum
+  min_likes: 100             # Twitter minimum
+  min_comments: 10           # Engagement indicator
+  recency_weight: 7          # Favor content from last N days
+
+# Custom thresholds for decision-making
+custom_thresholds:
+  skill_build_threshold:
+    min_hours_saved_monthly: 5      # Must save at least 5hrs/month
+    min_usage_frequency: "2x/week"  # Must use at least 2x/week
+    min_roi: 10                     # Must save 10+ hours total
+    min_quality: 0.8                # 80% of manual quality
+  
+  experiment_priority:
+    high:
+      max_cost: 5             # USD
+      max_time: 60            # Minutes
+    medium:
+      max_cost: 20
+      max_time: 240
+    low:
+      max_cost: 50
+      max_time: 480
+
+# Budget controls
+budget:
+  monthly_max: 50             # USD per month
+  per_experiment_max: 10      # USD per experiment
+  auto_run_threshold: 5       # Auto-run if under $5
+
+# Learning from past behavior
+learn_from_past:
+  enabled: true
+  query_history_days: 90      # Look back 90 days
+  min_similarity: 0.5         # Relevance threshold
+  weight_recent: 2.0          # 2x weight for recent queries
+
+# Retest settings
+longitudinal_tracking:
+  default_interval: 30        # Days between retests
+  max_duration: 90            # Track for up to 90 days
+  auto_retest: true           # Automatically schedule retests
+  alert_on_regression: true   # Alert if performance drops
+
+# Notification preferences
+notifications:
+  experiment_complete: true   # Notify when experiments finish
+  threshold_reached: true     # Notify when decision thresholds hit
+  budget_warning: 0.8         # Warn at 80% of budget
+  monthly_report: true        # Send monthly summary
